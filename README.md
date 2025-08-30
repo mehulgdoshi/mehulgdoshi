@@ -1,4 +1,6 @@
-## Hi there 👋
+
+![typewriter](https://github.com/user-attachments/assets/75cedb23-8f29-44c5-bef5-b847a6c2bb07)
+
 
 <!--
 **mehulgdoshi/mehulgdoshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
